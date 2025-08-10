@@ -32,7 +32,7 @@ const Contacts = () => {
                     className="my-4"
                 >
                 <a href={CONTACT.linkedin} target="_blank" rel="noopener noreferrer">
-                    LinkedIn: Raunak Bhuyan
+                    LinkedIn: Afroze Hussain
                 </a>
                 </motion.p>
 
@@ -43,7 +43,7 @@ const Contacts = () => {
                     className="my-4"
                 >
                 <a href={CONTACT.github} target="_blank" rel="noopener noreferrer">
-                    Github: Raunak-Bhuyan
+                    Github: a-rose27
                 </a>
                 </motion.p>
 
@@ -54,7 +54,7 @@ const Contacts = () => {
                     className="my-4"
                 >
                     <a href={CONTACT.instagram} target="_blank" rel="noopener noreferrer">
-                        Instagram: raunak_bhuyan
+                        Instagram: __a.rose__
                     </a>
                 </motion.p>   
 
